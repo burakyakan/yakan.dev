@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Check, Copy, Mail, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-export function ContactSection() {
+function ContactSection() {
   const [copied, setCopied] = useState(false);
   const email = "burak@yakan.dev";
 
@@ -17,14 +17,14 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="border-t border-border/60 py-20 sm:py-24"
+      className="border-t border-border/60 py-16"
     >
-      <div className="mx-auto max-w-4xl px-6">
+      <div className="sm:px-6">
         <div className="max-w-xl space-y-4">
           <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
             Get in touch
           </h2>
-          <p className="text-base leading-relaxed text-muted-foreground">
+          <p className="text-base sm:text-lg leading-relaxed text-muted-foreground">
             I&apos;m currently looking for a Summer 2027 software engineering
             internship across Europe. Whether you have an opportunity, a
             project idea, or just want to say hi, feel free to reach out.
@@ -66,21 +66,22 @@ export function ContactSection() {
         {/* Alternatif hızlı bağlantı satırı */}
         <div className="mt-8 flex flex-wrap items-center gap-6 text-sm text-muted-foreground">
           <a
+            href="https://github.com/burakyakan"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex items-center gap-1 transition-colors hover:text-foreground"
+            
+          >
+            GitHub
+            <ArrowUpRight className="size-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"/>
+          </a>
+          <a
             href="https://linkedin.com/in/burakyakan"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 transition-colors hover:text-foreground"
           >
             LinkedIn
-            <ArrowUpRight className="size-3.5" />
-          </a>
-          <a
-            href="https://github.com/burakyakan"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 transition-colors hover:text-foreground"
-          >
-            GitHub
             <ArrowUpRight className="size-3.5" />
           </a>
           <a
@@ -92,8 +93,19 @@ export function ContactSection() {
             Medium
             <ArrowUpRight className="size-3.5" />
           </a>
+          <a
+            href="https://dev.to/yakan"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 transition-colors hover:text-foreground"
+          >
+            DEV.to
+            <ArrowUpRight className="size-3.5" />
+          </a>
         </div>
       </div>
     </section>
   );
 }
+
+export default ContactSection

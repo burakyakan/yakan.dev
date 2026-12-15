@@ -3,18 +3,17 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
-export default function HeroSection() {
+function HeroSection() {
   return (
-    <section id="hero" className="flex flex-col items-center space-y-6 pt-4 text-center sm:pt-8">
-      <div>
-        <Image
-          src="/avatarr.jpg"
-          alt="Burak Yakan"
-          width={256}
-          height={256}
-          preload
-          className="rounded-full border border-border object-cover" />
-      </div>
+    <section id="hero" className="flex flex-col items-center space-y-6 text-center">
+      <Image
+        src="/avatar.jpg"
+        alt="Burak Yakan"
+        width={256}
+        height={256}
+        preload
+        className="rounded-full border border-border object-cover"
+      />
 
       {/* Durum Rozeti */}
       <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs text-muted-foreground">
@@ -47,3 +46,5 @@ export default function HeroSection() {
     </section>
   );
 }
+
+export default HeroSection

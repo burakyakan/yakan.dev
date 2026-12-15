@@ -10,14 +10,17 @@ const skills = [
   "Git & GitHub",
 ];
 
-export default function AboutSection() {
+function AboutSection() {
   return (
-    <section id="about" className="scroll-mt-24 space-y-6">
+    <section
+      id="about"
+      className="scroll-mt-24 space-y-6 border-t border-border/60 pt-16"
+    >
       <div className="space-y-1">
-        <h2 className="text-xl font-semibold tracking-tight text-foreground">
+        <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
           About
         </h2>
-        <p className="text-sm text-muted-foreground">
+        <p className="text-base sm:text-lg text-muted-foreground">
           Background, experience, and how I build software.
         </p>
       </div>
@@ -70,3 +73,5 @@ export default function AboutSection() {
     </section>
   );
 }
+
+export default AboutSection
