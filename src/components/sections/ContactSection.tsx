@@ -32,7 +32,7 @@ function ContactSection() {
         </div>
 
         <div className="mt-8 flex flex-wrap items-center gap-3">
-          {/* Doğrudan mail istemcisini açan ana CTA */}
+
           <Button
             nativeButton={false}
             render={<a href={`mailto:${email}`} />}
@@ -42,7 +42,6 @@ function ContactSection() {
             Say hello
           </Button>
 
-          {/* Tek tıkla e-posta kopyalama (Recruiter'lar için çok pratik) */}
           <Button
             type="button"
             variant="outline"
@@ -61,9 +60,9 @@ function ContactSection() {
               </>
             )}
           </Button>
+        
         </div>
 
-        {/* Alternatif hızlı bağlantı satırı */}
         <div className="mt-8 flex flex-wrap items-center gap-6 text-sm text-muted-foreground">
           <a
             href="https://github.com/burakyakan"
@@ -100,6 +99,15 @@ function ContactSection() {
             className="inline-flex items-center gap-1 transition-colors hover:text-foreground"
           >
             DEV.to
+            <ArrowUpRight className="size-3.5" />
+          </a>
+          <a
+            href="/Burak_Yakan_CV_EN.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 transition-colors hover:text-foreground"
+          >
+            CV
             <ArrowUpRight className="size-3.5" />
           </a>
         </div>

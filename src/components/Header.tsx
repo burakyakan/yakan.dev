@@ -2,7 +2,7 @@
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { Button } from "./ui/button";
-import { Download } from "lucide-react";
+import { ArrowDownToLine } from "lucide-react";
 import { handleSectionClick } from "@/lib/scroll";
 
 function Header() {
@@ -28,7 +28,7 @@ function Header() {
         <Button
           variant="default"
           size="sm"
-          className="sm:order-2 sm:ml-6"
+          className="sm:order-2 sm:ml-6 gap-2"
           nativeButton={false}
           render={
             <a
@@ -38,7 +38,7 @@ function Header() {
             />
           }
         >
-          <Download className="h-3.5 w-3.5" />
+          <ArrowDownToLine className="h-3.5 w-3.5" />
           Download CV
         </Button>
 
