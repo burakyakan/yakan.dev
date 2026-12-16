@@ -207,7 +207,7 @@ const jsonLd = {
       name: "yakan.dev Portfolio Source Code",
       codeRepository: "https://github.com/burakyakan/yakan.dev",
       programmingLanguage: ["Next.js", "TypeScript", "Tailwind CSS"],
-      targetProduct: { "@id": "https://yakan.dev/#website" },
+      about: { "@id": "https://yakan.dev/#website" },
       author: { "@id": "https://yakan.dev/#person" },
     },
     {
