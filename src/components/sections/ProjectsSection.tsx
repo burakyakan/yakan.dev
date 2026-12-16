@@ -155,7 +155,7 @@ function ProjectsSection() {
               {project.tech.map((item) => (
                 <span
                   key={item}
-                  className="rounded-md bg-muted px-2 py-0.5 text-xs text-muted-foreground"
+                  className="rounded-md bg-muted px-2 py-0.5 text-xs text-foreground/75"
                 >
                   {item}
                 </span>

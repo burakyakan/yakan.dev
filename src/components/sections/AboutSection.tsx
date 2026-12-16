@@ -14,7 +14,7 @@ function AboutSection() {
   return (
     <section
       id="about"
-      className="scroll-mt-24 space-y-10 border-t border-border/60 pt-12"
+      className="scroll-mt-24 space-y-6 border-t border-border/60 pt-12"
     >
       <div className="space-y-1">
         <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
@@ -29,7 +29,7 @@ function AboutSection() {
         <p>
           I&apos;m a third-year Computer Engineering student at{" "}
           <span className="font-medium text-foreground">Yaşar University</span>{" "}
-          in İzmir, focused on full-stack web development and product
+          in İzmir, Türkiye, focused on full-stack web development and product
           engineering. I learn best by building and deploying complete
           applications end-to-end—caring just as much about clean state
           management and underlying logic as I do about fast, uncluttered
