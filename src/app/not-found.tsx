@@ -17,7 +17,7 @@ function NotFound() {
 
       <Button nativeButton={false} className="group mt-8" render={<Link href="/" />}>
         <ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" />
-        Back to Home
+        Back to home
       </Button>
     </div>
   );

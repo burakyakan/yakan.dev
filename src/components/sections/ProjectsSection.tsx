@@ -17,6 +17,7 @@ const projects: Project[] = [
     description:
       "Yes, this website is also a project of mine!",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
+    image: "/projects/yakan.dev.png",
     liveUrl: "https://yakan.dev",
     githubUrl: "https://github.com/burakyakan/yakan.dev",
   },
@@ -77,7 +78,7 @@ function ProjectsSection() {
   return (
     <section
       id="projects"
-      className="scroll-mt-24 space-y-6 border-t border-border/60 pt-16"
+      className="scroll-mt-24 space-y-6 border-t border-border/60 pt-12"
     >
       <div className="space-y-1">
         <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">

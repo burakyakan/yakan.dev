@@ -1,7 +1,9 @@
+"use client";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import { handleSectionClick } from "@/lib/scroll";
 
 function HeroSection() {
   return (
@@ -15,13 +17,11 @@ function HeroSection() {
         className="rounded-full border border-border object-cover"
       />
 
-      {/* Durum Rozeti */}
       <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs text-muted-foreground">
         <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
         Open to Summer 2027 Erasmus+ Internships
       </div>
 
-      {/* Ana Başlık & Kısa Tanıtım */}
       <div className="space-y-3">
         <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
           👋 Hi, I'm Burak Yakan
@@ -32,14 +32,12 @@ function HeroSection() {
         </p>
       </div>
 
-      {/* Aksiyon Butonları */}
       <div className="flex flex-wrap items-center gap-3 pt-1">
-        <Button nativeButton={false} render={<Link href="/#projects" />}>
+        <Button nativeButton={false} render={<Link href="/#projects" onClick={handleSectionClick("projects")} />}>
           View projects
-          <ArrowRight className="ml-2 h-4 w-4" />
+          <ArrowRight className="h-4 w-4" />
         </Button>
-
-        <Button nativeButton={false} variant="outline" render={<Link href="/#contact" />}>
+        <Button nativeButton={false} variant="outline" render={<Link href="/#contact" onClick={handleSectionClick("contact")} />}>
           Get in touch
         </Button>
       </div>

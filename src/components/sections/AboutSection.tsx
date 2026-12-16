@@ -14,7 +14,7 @@ function AboutSection() {
   return (
     <section
       id="about"
-      className="scroll-mt-24 space-y-6 border-t border-border/60 pt-16"
+      className="scroll-mt-24 space-y-10 border-t border-border/60 pt-12"
     >
       <div className="space-y-1">
         <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">

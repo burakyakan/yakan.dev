@@ -17,7 +17,7 @@ function ContactSection() {
   return (
     <section
       id="contact"
-      className="border-t border-border/60 py-16"
+      className="border-t border-border/60 py-12"
     >
       <div className="sm:px-6">
         <div className="max-w-xl space-y-4">
