@@ -14,8 +14,7 @@ function BlogPage() {
 
       <h1 className="text-3xl font-bold tracking-tight">Blog</h1>
       <p className="mt-4 max-w-xl leading-relaxed text-muted-foreground">
-        Thoughts on frontend development, software engineering, and building
-        for the web. First posts are on the way.
+        Thoughts on web development, software engineering, and technological advancements. First posts are on the way.
       </p>
     </div>
   );
