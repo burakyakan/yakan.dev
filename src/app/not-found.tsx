@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 function NotFound() {
   return (
     <div className="mx-auto flex min-h-[70vh] max-w-3xl flex-col items-center justify-center px-6 text-center">
-      <p className="font-mono text-7xl font-bold tracking-tighter text-muted-foreground/80 sm:text-9xl">
+      <p className="font-sans text-7xl font-bold tracking-tigher text-muted-foreground/80 sm:text-9xl">
         404
       </p>
       <h1 className="mt-4 text-2xl font-semibold tracking-tight sm:text-3xl">

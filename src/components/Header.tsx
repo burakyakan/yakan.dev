@@ -28,7 +28,7 @@ function Header() {
         <Button
           variant="default"
           size="sm"
-          className="sm:order-2 sm:ml-6 gap-2"
+          className="sm:order-2 sm:ml-6 gap-2 group"
           nativeButton={false}
           render={
             <a
@@ -38,7 +38,7 @@ function Header() {
             />
           }
         >
-          <ArrowDownToLine className="h-3.5 w-3.5" />
+          <ArrowDownToLine className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-y-px" />
           Download CV
         </Button>
 

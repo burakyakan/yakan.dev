@@ -22,7 +22,7 @@ export const experienceItems: TimelineItem[] = [
 
 export const educationItems: TimelineItem[] = [
   {
-    title: "BSc, Computer Engineering",
+    title: "BSc in Computer Engineering",
     organization: "Yaşar University",
     url: "https://www.yasar.edu.tr",
     location: "İzmir, Türkiye",

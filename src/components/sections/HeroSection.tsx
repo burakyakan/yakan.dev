@@ -33,9 +33,9 @@ function HeroSection() {
       </div>
 
       <div className="flex flex-wrap items-center gap-3 pt-1">
-        <Button nativeButton={false} render={<Link href="/#projects" onClick={handleSectionClick("projects")} />}>
+        <Button nativeButton={false} render={<Link href="/#projects" onClick={handleSectionClick("projects")} className="group" />}>
           View projects
-          <ArrowRight className="h-4 w-4" />
+          <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
         </Button>
         <Button nativeButton={false} variant="outline" render={<Link href="/#contact" onClick={handleSectionClick("contact")} />}>
           Get in touch
