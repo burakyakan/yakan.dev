@@ -5,8 +5,9 @@ import { cn } from "@/lib/utils";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { ThemeProvider } from "@/components/ThemeProvider";
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
+const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://yakan.dev"),
@@ -70,9 +71,6 @@ export const metadata: Metadata = {
   },
 };
 
-
-
-
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -113,8 +111,6 @@ const jsonLd = {
         "Web Development",
       ],
     },
-
-
     {
       "@type": "WebSite",
       "@id": "https://yakan.dev/#website",
@@ -190,7 +186,6 @@ const jsonLd = {
       operatingSystem: "Windows, macOS, Linux",
       author: { "@id": "https://yakan.dev/#person" },
     },
-
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/burakyakan/yakan.dev#source",
@@ -261,12 +256,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={cn("h-full", "antialiased", "font-sans", inter.variable)}
     >
       <body className="min-h-full flex flex-col">
-        <Header />
-        <main className="flex-1">{children}</main>
-        <Footer />
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+        >
+          <Header />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </ThemeProvider>
 
         <script
           type="application/ld+json"

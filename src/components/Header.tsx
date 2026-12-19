@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Button } from "./ui/button";
 import { ArrowDownToLine } from "lucide-react";
 import { handleSectionClick } from "@/lib/scroll";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 function Header() {
 
@@ -56,6 +57,7 @@ function Header() {
             Contact
           </Link>
         </nav>
+        <ThemeToggle></ThemeToggle>
       </div>
     </header>
   );
