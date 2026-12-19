@@ -58,6 +58,7 @@ export const projects: Project[] = [
     description:
       "Minimalist typing test web app that calculates final WPM and accuracy results upon test completion.",
     tech: ["JavaScript", "HTML", "CSS"],
+    image: "/projects/typingtest.png",
     liveUrl: "https://typingtest.yakan.dev",
     githubUrl: "https://github.com/burakyakan/typing-test",
   },

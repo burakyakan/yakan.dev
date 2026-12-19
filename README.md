@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+├── preview.png                   # A preview image of the site for GitHub
 
-## Getting Started
+# 🧑‍💻 Burak Yakan – Personal Portfolio
 
-First, run the development server:
+A clean, minimalist, and responsive personal portfolio website built with Next.js, TypeScript, and Tailwind CSS. Designed to showcase my background, software engineering projects, blog posts, and contact details with seamless dark/light mode support and strong technical SEO.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+🔗 **Live Site:** [yakan.dev](https://yakan.dev)
+
+![Personal Portfolio Preview](./preview.png)
+
+## ✨ Features
+
+- **Minimalist & Responsive UI:** Clean layout with a sticky 3-column desktop header and a balanced two-row mobile navigation bar that adapts cleanly across viewports.
+- **Dark & Light Mode:** Smooth theme toggling powered by `next-themes` with animated Sun/Moon icon transitions and zero layout shift on initial load.
+- **Project Showcase & Blog:** Dedicated sections for featured software projects and blog posts, with quick navigation and direct links to live demos and source code.
+- **One-Click CV Download:** Built-in `Download CV` button in the header for instant access to my up-to-date resume PDF.
+- **Technical SEO & Social Previews:** Configured with Next.js Metadata API, canonical URLs, `robots` directives, Open Graph, Twitter cards, and multi-format favicons (`icon.svg` & `favicon.ico`).
+
+## 🛠️ Tech Stack
+
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **UI Components:** shadcn/ui
+- **Theme:** `next-themes`
+- **Icons:** Lucide React
+- **Deployment:** Vercel
+
+## 📁 Project Structure
+
+```text
+yakan.dev/
+├── public/
+│   ├── projects/                 # Project preview screenshots
+│   │   ├── currency.png
+│   │   ├── ecommerce.png
+│   │   ├── kanban.png
+│   │   ├── weather.png
+│   │   └── yakan.dev.png
+│   ├── avatar.jpg                # Profile photo
+│   ├── Burak_Yakan_CV_EN.pdf     # Downloadable CV file
+│   ├── icon-192.png              # PWA icon (192x192)
+│   ├── icon-512.png              # PWA icon (512x512)
+│   └── og-image.png              # Social media Open Graph preview image
+├── src/
+│   ├── app/
+│   │   ├── blog/
+│   │   │   └── page.tsx          # Blog page
+│   │   ├── apple-icon.png        # Apple Touch Icon
+│   │   ├── favicon.ico           # Standard favicon for search engines & legacy browsers
+│   │   ├── globals.css           # Global styles & Tailwind configuration
+│   │   ├── icon.svg              # Vector favicon for modern browsers
+│   │   ├── layout.tsx            # Root layout, theme provider, and SEO metadata
+│   │   ├── manifest.ts           # Web app manifest configuration
+│   │   ├── not-found.tsx         # Custom 404 page
+│   │   ├── page.tsx              # Home page
+│   │   ├── robots.ts             # Search engine crawler instructions
+│   │   └── sitemap.ts            # Dynamic XML sitemap
+│   ├── components/
+│   │   ├── sections/             # Page sections (Hero, About, Timeline, Projects, Contact)
+│   │   ├── ui/                   # shadcn/ui base components
+│   │   ├── Footer.tsx            # Site footer
+│   │   ├── HashCleaner.tsx       # Cleans URL hashes on scroll/navigation
+│   │   ├── Header.tsx            # Responsive sticky navigation header
+│   │   ├── icons.tsx             # Custom SVG icons
+│   │   ├── ThemeProvider.tsx     # next-themes provider wrapper
+│   │   └── ThemeToggle.tsx       # Dark/light mode toggle button
+│   ├── data/
+│   │   ├── projects.ts           # Projects data
+│   │   ├── skills.ts             # Skills data
+│   │   └── timeline.ts           # Education & experience timeline data
+│   └── lib/
+│       ├── scroll.ts             # Smooth scrolling helper
+│       └── utils.ts              # Tailwind class merging & utility helpers
+├── .gitignore
+├── components.json               # shadcn/ui configuration
+├── eslint.config.mjs             # ESLint configuration
+├── LICENSE                       # MIT License
+├── next.config.ts                # Next.js configuration
+├── package.json                  # Project dependencies and scripts
+├── preview.png                   # A preview image of the site for GitHub
+├── README.md                     # Project documentation
+└── tsconfig.json                 # TypeScript configuration
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Clone the repository**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   ```bash
+   git clone [https://github.com/burakyakan/yakan.dev.git](https://github.com/burakyakan/yakan.dev.git)
+   cd yakan.dev
+   ```
+2. **Install dependencies**
 
-## Learn More
+   ```bash
+   npm install
+   ```
+3. **Run the development server**
 
-To learn more about Next.js, take a look at the following resources:
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📄 License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+[MIT License](./LICENSE), © 2026 Burak Yakan - [yakan.dev](https://yakan.dev)
 
-## Deploy on Vercel
+## 🌐 Check Out My Other Projects
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Kanban Board** *(React, TypeScript & Tailwind CSS)* · [GitHub](https://github.com/burakyakan/kanban-board) | [Live Site](https://kanban.yakan.dev/)
+- **E-Commerce Storefront** *(React, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/react-ecommerce-app) | [Live Site](https://biraziburada.yakan.dev/)
+- **Typing Test** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/typing-test) | [Live Site](https://typingtest.yakan.dev/)
+- **Currency Converter** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/currency-converter-app) | [Live Site](https://currency.yakan.dev/)
+- **Weather Forecast** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/weather-app) | [Live Site](https://weather.yakan.dev)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Let's Connect
+
+**[yakan.dev](https://yakan.dev)** • **[GitHub](https://github.com/burakyakan)** • **[LinkedIn](https://linkedin.com/in/burakyakan)** • **[burak@yakan.dev](mailto:burak@yakan.dev)**
