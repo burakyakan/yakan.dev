@@ -1,6 +1,4 @@
-├── preview.png                   # A preview image of the site for GitHub
-
-# 🧑‍💻 Burak Yakan – Personal Portfolio
+# 👨🏻‍💻 Personal Portfolio
 
 A clean, minimalist, and responsive personal portfolio website built with Next.js, TypeScript, and Tailwind CSS. Designed to showcase my background, software engineering projects, blog posts, and contact details with seamless dark/light mode support and strong technical SEO.
 
@@ -31,56 +29,65 @@ A clean, minimalist, and responsive personal portfolio website built with Next.j
 ```text
 yakan.dev/
 ├── public/
-│   ├── projects/                 # Project preview screenshots
+│   ├── projects/                       # Project preview screenshots
 │   │   ├── currency.png
 │   │   ├── ecommerce.png
 │   │   ├── kanban.png
 │   │   ├── weather.png
 │   │   └── yakan.dev.png
-│   ├── avatar.jpg                # Profile photo
-│   ├── Burak_Yakan_CV_EN.pdf     # Downloadable CV file
-│   ├── icon-192.png              # PWA icon (192x192)
-│   ├── icon-512.png              # PWA icon (512x512)
-│   └── og-image.png              # Social media Open Graph preview image
+│   ├── avatar.jpg                      # Profile photo
+│   ├── Burak_Yakan_CV_EN.pdf           # Downloadable CV file
+│   ├── icon-192.png                    # PWA icon (192x192)
+│   ├── icon-512.png                    # PWA icon (512x512)
+│   └── og-image.png                    # Social media Open Graph preview image
 ├── src/
 │   ├── app/
 │   │   ├── blog/
-│   │   │   └── page.tsx          # Blog page
-│   │   ├── apple-icon.png        # Apple Touch Icon
-│   │   ├── favicon.ico           # Standard favicon for search engines & legacy browsers
-│   │   ├── globals.css           # Global styles & Tailwind configuration
-│   │   ├── icon.svg              # Vector favicon for modern browsers
-│   │   ├── layout.tsx            # Root layout, theme provider, and SEO metadata
-│   │   ├── manifest.ts           # Web app manifest configuration
-│   │   ├── not-found.tsx         # Custom 404 page
-│   │   ├── page.tsx              # Home page
-│   │   ├── robots.ts             # Search engine crawler instructions
-│   │   └── sitemap.ts            # Dynamic XML sitemap
+│   │   │   └── page.tsx                # Blog page
+│   │   ├── apple-icon.png              # Apple Touch Icon
+│   │   ├── favicon.ico                 # Standard favicon for search engines & legacy browsers
+│   │   ├── globals.css                 # Global styles & Tailwind configuration
+│   │   ├── icon.svg                    # Vector favicon for modern browsers
+│   │   ├── layout.tsx                  # Root layout, theme provider, and SEO metadata
+│   │   ├── manifest.ts                 # Web app manifest configuration
+│   │   ├── not-found.tsx               # Custom 404 page
+│   │   ├── page.tsx                    # Home page
+│   │   ├── robots.ts                   # Search engine crawler instructions
+│   │   └── sitemap.ts                  # Dynamic XML sitemap
 │   ├── components/
-│   │   ├── sections/             # Page sections (Hero, About, Timeline, Projects, Contact)
-│   │   ├── ui/                   # shadcn/ui base components
-│   │   ├── Footer.tsx            # Site footer
-│   │   ├── HashCleaner.tsx       # Cleans URL hashes on scroll/navigation
-│   │   ├── Header.tsx            # Responsive sticky navigation header
-│   │   ├── icons.tsx             # Custom SVG icons
-│   │   ├── ThemeProvider.tsx     # next-themes provider wrapper
-│   │   └── ThemeToggle.tsx       # Dark/light mode toggle button
+│   │   ├── sections/
+│   │   │   ├── AboutSection.tsx        # Background, bio, and interests section
+│   │   │   ├── AboutTimeline.tsx       # Experience and education section
+│   │   │   ├── ContactSection.tsx      # Contact info section
+│   │   │   ├── HeroSection.tsx         # Hero section
+│   │   │   └── ProjectsSection.tsx     # Projects section
+│   │   ├── ui/
+│   │   │   ├── badge.tsx               # shadcn/ui badge component
+│   │   │   ├── button.tsx              # shadcn/ui button component
+│   │   │   └── card.tsx                # shadcn/ui card component
+│   │   ├── flags.tsx                   # Country/language flag icons or components
+│   │   ├── Footer.tsx                  # Site footer
+│   │   ├── HashCleaner.tsx             # Cleans URL hashes on scroll/navigation
+│   │   ├── Header.tsx                  # Responsive sticky navigation header
+│   │   ├── icons.tsx                   # Custom SVG icons
+│   │   ├── ThemeProvider.tsx           # next-themes provider wrapper
+│   │   └── ThemeToggle.tsx             # Dark/light mode toggle button
 │   ├── data/
-│   │   ├── projects.ts           # Projects data
-│   │   ├── skills.ts             # Skills data
-│   │   └── timeline.ts           # Education & experience timeline data
+│   │   ├── projects.ts                 # Projects data
+│   │   ├── skills.ts                   # Skills data
+│   │   └── timeline.ts                 # Education & experience timeline data
 │   └── lib/
-│       ├── scroll.ts             # Smooth scrolling helper
-│       └── utils.ts              # Tailwind class merging & utility helpers
+│       ├── scroll.ts                   # Smooth scrolling helper
+│       └── utils.ts                    # Tailwind class merging & utility helpers
 ├── .gitignore
-├── components.json               # shadcn/ui configuration
-├── eslint.config.mjs             # ESLint configuration
-├── LICENSE                       # MIT License
-├── next.config.ts                # Next.js configuration
-├── package.json                  # Project dependencies and scripts
-├── preview.png                   # A preview image of the site for GitHub
-├── README.md                     # Project documentation
-└── tsconfig.json                 # TypeScript configuration
+├── components.json                     # shadcn/ui configuration
+├── eslint.config.mjs                   # ESLint configuration
+├── LICENSE                             # MIT License
+├── next.config.ts                      # Next.js configuration
+├── package.json                        # Project dependencies and scripts
+├── preview.png                         # A preview image of the site for GitHub
+├── README.md                           # Project documentation
+└── tsconfig.json                       # TypeScript configuration
 ```
 
 ## 🚀 Getting Started

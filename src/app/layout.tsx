@@ -260,7 +260,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={cn("h-full", "antialiased", "font-sans", inter.variable, geistMono.variable)}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col selection:bg-[#65522d]/35 selection:text-foreground dark:selection:bg-[#65522d]/70">
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

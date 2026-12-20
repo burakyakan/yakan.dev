@@ -24,10 +24,11 @@ function ContactSection() {
           <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
             Get in touch
           </h2>
-          <p className="text-base sm:text-lg leading-relaxed text-muted-foreground">
-            I&apos;m currently looking for a Summer 2027 software engineering
-            internship across Europe. Whether you have an opportunity, a
-            project idea, or just want to say hi, feel free to reach out.
+          <p className="text-pretty text-base sm:text-lg leading-relaxed text-muted-foreground">
+            I&apos;m currently looking for a Summer 2027 Erasmus+ software engineering 
+            internship in Europe, with a strong interest in frontend and full-stack development. 
+            I'm excited to join a team where I can build real-world products and keep learning. 
+            Whether you have an opportunity, a project idea, or just want to say hi, feel free to reach out.
           </p>
         </div>
 

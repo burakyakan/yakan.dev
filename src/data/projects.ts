@@ -20,7 +20,7 @@ export const projects: Project[] = [
   {
     title: "Kanban Board",
     description:
-      "Responsive drag-and-drop task management board with persistent local storage and smooth column reordering.",
+      "Responsive drag-and-drop Kanban-style task management board with persistent local storage and smooth task reordering across columns.",
     tech: ["React", "TypeScript", "Tailwind CSS", "shadcn/ui", "dnd-kit"],
     image: "/projects/kanban.png",
     liveUrl: "https://kanban.yakan.dev",
@@ -30,7 +30,7 @@ export const projects: Project[] = [
     title: "E-Commerce Storefront",
     description:
       "Interactive storefront featuring client-side routing, multi-attribute filtering, global search, and dynamic product pages.",
-    tech: ["React", "TypeScript", "React Router", "Context API", "Tailwind CSS"],
+    tech: ["React", "JavaScript", "React Router", "Context API"],
     image: "/projects/ecommerce.png",
     liveUrl: "https://biraziburada.yakan.dev",
     githubUrl: "https://github.com/burakyakan/react-ecommerce-app",
@@ -38,8 +38,8 @@ export const projects: Project[] = [
   {
     title: "Weather Forecast App",
     description:
-      "City-search weather application displaying current conditions and multi-day forecasts powered by Open-Meteo APIs.",
-    tech: ["JavaScript", "TypeScript", "Open-Meteo API", "CSS"],
+      "Real-time weather forecast app powered by the Open-Meteo API, featuring instant updates and persistent storage for recent city searches.",
+    tech: ["JavaScript", "HTML", "CSS", "Open-Meteo API"],
     image: "/projects/weather.png",
     liveUrl: "https://weather.yakan.dev",
     githubUrl: "https://github.com/burakyakan/weather-app",
@@ -47,8 +47,8 @@ export const projects: Project[] = [
   {
     title: "Currency Converter",
     description:
-      "Multi-language real-time currency conversion web app integrated with the Frankfurter exchange rate API.",
-    tech: ["JavaScript", "Frankfurter API", "HTML", "CSS"],
+      "Multi-language currency converter delivering real-time exchange rates across 15 major currencies via the Frankfurter API.",
+    tech: ["JavaScript", "HTML", "CSS", "Frankfurter API"],
     image: "/projects/currency.png",
     liveUrl: "https://currency.yakan.dev",
     githubUrl: "https://github.com/burakyakan/currency-converter",
@@ -56,7 +56,7 @@ export const projects: Project[] = [
   {
     title: "Typing Speed Test",
     description:
-      "Minimalist typing test web app that calculates final WPM and accuracy results upon test completion.",
+      "Minimalist typing test web app that measures typing speed and accuracy, delivering detailed WPM and performance results upon completion.",
     tech: ["JavaScript", "HTML", "CSS"],
     image: "/projects/typingtest.png",
     liveUrl: "https://typingtest.yakan.dev",
@@ -66,7 +66,8 @@ export const projects: Project[] = [
     title: "CityLink Transit System",
     description:
       "Desktop public transportation management app with separate passenger and admin interfaces and file-based persistence.",
-    tech: ["Java", "Java Swing", "OOP", "UML"],
+    tech: ["Java", "Swing"],
+    image: "/projects/citylink.png",
     githubUrl: "https://github.com/burakyakan/citylink",
   },
 ];

@@ -27,8 +27,8 @@ function HeroSection() {
           👋 Hi, I'm Burak Yakan
         </h1>
         <p className="max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-          I'm a third-year Computer Engineering student at Yaşar University, building clean and
-          fast web applications with React, Next.js, and TypeScript.
+          I'm a third-year Computer Engineering student at Yaşar University, building modern and
+          responsive web applications with React, Next.js, and TypeScript.
         </p>
       </div>
 
