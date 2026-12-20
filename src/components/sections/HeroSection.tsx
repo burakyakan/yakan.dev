@@ -14,6 +14,7 @@ function HeroSection() {
         width={256}
         height={256}
         preload
+        fetchPriority="high"
         className="rounded-full border border-border object-cover"
       />
 
