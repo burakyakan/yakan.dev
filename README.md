@@ -1,5 +1,3 @@
-├── preview.png                   # A preview image of the site for GitHub
-
 # 🧑‍💻 Burak Yakan – Personal Portfolio
 
 A clean, minimalist, and responsive personal portfolio website built with Next.js, TypeScript, and Tailwind CSS. Designed to showcase my background, software engineering projects, blog posts, and contact details with seamless dark/light mode support and strong technical SEO.
