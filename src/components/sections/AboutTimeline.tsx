@@ -7,7 +7,7 @@ function TimelineList({ items }: { items: TimelineItem[] }) {
       {items.map((item) => (
         <div key={`${item.title}-${item.date}`} className="relative">
           <span
-            className={`absolute -left-[24.5px] top-1.25 h-2.5 w-2.5 -translate-x-1/2 rounded-full ring-4 ring-background ${
+            className={`absolute left-[-24.5px] top-1.25 h-2.5 w-2.5 -translate-x-1/2 rounded-full ring-4 ring-background ${
               item.current
                 ? "bg-foreground"
                 : "bg-zinc-300 dark:bg-zinc-700"

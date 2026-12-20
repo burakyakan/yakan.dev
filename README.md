@@ -1,6 +1,6 @@
 # 👨🏻‍💻 Personal Portfolio
 
-A clean, minimalist, and responsive personal portfolio website built with Next.js, TypeScript, and Tailwind CSS. Designed to showcase my background, software engineering projects, blog posts, and contact details with seamless dark/light mode support and strong technical SEO.
+A clean, minimalist, and responsive personal portfolio website built with Next.js, TypeScript, and Tailwind CSS. Designed to showcase my background, software engineering projects, blog posts, and contact details with seamless dark/light mode support, strong technical SEO, and privacy-friendly analytics.
 
 🔗 **Live Site:** [yakan.dev](https://yakan.dev)
 
@@ -13,6 +13,8 @@ A clean, minimalist, and responsive personal portfolio website built with Next.j
 - **Project Showcase & Blog:** Dedicated sections for featured software projects and blog posts, with quick navigation and direct links to live demos and source code.
 - **One-Click CV Download:** Built-in `Download CV` button in the header for instant access to my up-to-date resume PDF.
 - **Technical SEO & Social Previews:** Configured with Next.js Metadata API, canonical URLs, `robots` directives, Open Graph, Twitter cards, and multi-format favicons (`icon.svg` & `favicon.ico`).
+- **Security Headers:** Configured strict HTTP security headers (including CSP) via `next.config.ts`.
+- **Analytics:** Privacy-friendly, cookie-free visitor and page-view tracking powered by Vercel Analytics.
 
 ## 🛠️ Tech Stack
 
@@ -23,6 +25,7 @@ A clean, minimalist, and responsive personal portfolio website built with Next.j
 - **Theme:** `next-themes`
 - **Icons:** Lucide React
 - **Deployment:** Vercel
+- **Analytics:** Vercel Analytics
 
 ## 📁 Project Structure
 

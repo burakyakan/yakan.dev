@@ -11,7 +11,7 @@ export const projects: Project[] = [
   {
     title: "Personal Portfolio",
     description:
-      "Yes, this website is also a project of mine!",
+      "Yes, this website itself! A minimalist developer portfolio with dark/light mode, technical SEO, security headers, and privacy-friendly analytics.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
     image: "/projects/yakan.dev.png",
     liveUrl: "https://yakan.dev",
