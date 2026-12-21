@@ -36,13 +36,13 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/burakyakan/react-ecommerce-app",
   },
   {
-    title: "Weather Forecast App",
+    title: "Typing Speed Test",
     description:
-      "Real-time weather forecast app powered by the Open-Meteo API, featuring instant updates and persistent storage for recent city searches.",
-    tech: ["JavaScript", "HTML", "CSS", "Open-Meteo API"],
-    image: "/projects/weather.png",
-    liveUrl: "https://weather.yakan.dev",
-    githubUrl: "https://github.com/burakyakan/weather-app",
+      "Minimalist typing test web app that measures typing speed and accuracy, delivering detailed WPM and performance results upon completion.",
+    tech: ["JavaScript", "HTML", "CSS"],
+    image: "/projects/typingtest.png",
+    liveUrl: "https://typingtest.yakan.dev",
+    githubUrl: "https://github.com/burakyakan/typing-test",
   },
   {
     title: "Currency Converter",
@@ -54,13 +54,13 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/burakyakan/currency-converter",
   },
   {
-    title: "Typing Speed Test",
+    title: "Weather Forecast App",
     description:
-      "Minimalist typing test web app that measures typing speed and accuracy, delivering detailed WPM and performance results upon completion.",
-    tech: ["JavaScript", "HTML", "CSS"],
-    image: "/projects/typingtest.png",
-    liveUrl: "https://typingtest.yakan.dev",
-    githubUrl: "https://github.com/burakyakan/typing-test",
+      "Real-time weather forecast app powered by the Open-Meteo API, featuring instant updates and persistent storage for recent city searches.",
+    tech: ["JavaScript", "HTML", "CSS", "Open-Meteo API"],
+    image: "/projects/weather.png",
+    liveUrl: "https://weather.yakan.dev",
+    githubUrl: "https://github.com/burakyakan/weather-app",
   },
   {
     title: "CityLink Transit System",
