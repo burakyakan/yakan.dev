@@ -38,7 +38,7 @@ export const projects: Project[] = [
   {
     title: "Typing Speed Test",
     description:
-      "Minimalist typing test web app that measures typing speed and accuracy, delivering detailed WPM and performance results upon completion.",
+      "Minimalist, responsive typing test web app that measures typing speed and accuracy with detailed WPM results, dark/light themes, and cross-device support.",
     tech: ["JavaScript", "HTML", "CSS"],
     image: "/projects/typingtest.png",
     liveUrl: "https://typingtest.yakan.dev",
