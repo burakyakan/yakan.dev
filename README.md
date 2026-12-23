@@ -73,6 +73,7 @@ yakan.dev/
 │   │   ├── HashCleaner.tsx             # Cleans URL hashes on scroll/navigation
 │   │   ├── Header.tsx                  # Responsive sticky navigation header
 │   │   ├── icons.tsx                   # Custom SVG icons
+│   │   ├── ThemeColorSync.tsx          # Dynamic PWA theme-color sync
 │   │   ├── ThemeProvider.tsx           # next-themes provider wrapper
 │   │   └── ThemeToggle.tsx             # Dark/light mode toggle button
 │   ├── data/

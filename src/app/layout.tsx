@@ -8,8 +8,18 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
+import type { Viewport } from "next";
+import { ThemeColorSync } from "@/components/ThemeColorSync";
+
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono" });
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#fcfcfc" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f0f0f" },
+  ],
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://yakan.dev"),
@@ -268,6 +278,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           enableSystem
           disableTransitionOnChange
         >
+          <ThemeColorSync />
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
