@@ -33,7 +33,7 @@ export const projects: Project[] = [
     tech: ["React", "JavaScript", "React Router", "Context API"],
     image: "/projects/ecommerce.png",
     liveUrl: "https://biraziburada.yakan.dev",
-    githubUrl: "https://github.com/burakyakan/react-ecommerce-app",
+    githubUrl: "https://github.com/burakyakan/ecommerce-storefront",
   },
   {
     title: "Typing Speed Test",

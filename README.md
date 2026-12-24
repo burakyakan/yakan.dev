@@ -99,7 +99,7 @@ yakan.dev/
 1. **Clone the repository**
 
    ```bash
-   git clone [https://github.com/burakyakan/yakan.dev.git](https://github.com/burakyakan/yakan.dev.git)
+   git clone https://github.com/burakyakan/yakan.dev.git
    cd yakan.dev
    ```
 2. **Install dependencies**
@@ -120,9 +120,9 @@ yakan.dev/
 ## 🌐 Check Out My Other Projects
 
 - **Kanban Board** *(React, TypeScript & Tailwind CSS)* · [GitHub](https://github.com/burakyakan/kanban-board) | [Live Site](https://kanban.yakan.dev/)
-- **E-Commerce Storefront** *(React, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/react-ecommerce-app) | [Live Site](https://biraziburada.yakan.dev/)
+- **E-Commerce Storefront** *(React, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/ecommerce-storefront) | [Live Site](https://biraziburada.yakan.dev/)
 - **Typing Test** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/typing-test) | [Live Site](https://typingtest.yakan.dev/)
-- **Currency Converter** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/currency-converter-app) | [Live Site](https://currency.yakan.dev/)
+- **Currency Converter** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/currency-converter) | [Live Site](https://currency.yakan.dev/)
 - **Weather Forecast** *(HTML, CSS & JavaScript)* · [GitHub](https://github.com/burakyakan/weather-app) | [Live Site](https://weather.yakan.dev)
 
 ## 🤝 Let's Connect
