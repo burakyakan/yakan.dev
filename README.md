@@ -68,6 +68,7 @@ yakan.dev/
 │   │   │   ├── badge.tsx               # shadcn/ui badge component
 │   │   │   ├── button.tsx              # shadcn/ui button component
 │   │   │   └── card.tsx                # shadcn/ui card component
+│   │   ├── CurrentYear.tsx             # Current dynamic year data for the footer
 │   │   ├── flags.tsx                   # Country/language flag icons or components
 │   │   ├── Footer.tsx                  # Site footer
 │   │   ├── HashCleaner.tsx             # Cleans URL hashes on scroll/navigation

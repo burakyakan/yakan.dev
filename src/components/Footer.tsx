@@ -1,8 +1,10 @@
+import CurrentYear from "./CurrentYear";
+
 function Footer() {
   return (
     <footer className="mt-auto border-t border-border/60 py-6 text-sm text-muted-foreground">
       <div className="mx-auto flex max-w-4xl flex-col items-center justify-between gap-4 px-6 sm:flex-row">
-        <p>© 2026 Burak Yakan</p>
+        <p>© <CurrentYear /> Burak Yakan</p>
 
         <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 sm:gap-6">
           <a
